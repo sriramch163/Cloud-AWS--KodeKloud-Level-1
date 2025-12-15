@@ -1,0 +1,106 @@
+Task Objective (Q-8)
+
+Create a private S3 bucket named devops-s3-5009-t4q1
+
+Ensure all public access is blocked
+
+Copy the file /tmp/devops-t4q1.txt to the S3 bucket
+
+Work only in us-east-1
+
+Use showcreds to access AWS
+
+Part A: Access AWS Console
+
+In the aws-client terminal, run:
+
+showcreds
+
+
+Copy:
+
+Console URL
+
+Username
+
+Password
+
+Open the URL in a browser and log in.
+
+Set region to:
+
+us-east-1 (N. Virginia)
+
+Part B: Create Private S3 Bucket (Console)
+
+Go to:
+
+Services → S3
+
+
+Click:
+
+Create bucket
+
+Bucket Configuration
+
+Bucket name:
+
+devops-s3-5009-t4q1
+
+
+Region:
+
+us-east-1
+
+Object Ownership
+
+Select:
+
+ACLs disabled (recommended)
+
+
+Object ownership:
+
+Bucket owner enforced
+
+Block Public Access (Critical)
+
+Ensure ALL options are checked:
+
+✅ Block all public access
+
+✅ Block public ACLs
+
+✅ Block public bucket policies
+
+(Do not uncheck anything)
+
+Remaining Settings
+
+Leave everything else as default
+
+Click:
+
+Create bucket
+
+Part C: Upload File Using AWS CLI (Required)
+
+⚠️ This step must be done from the aws-client terminal, not the console upload.
+
+1. Verify the file exists
+ls /tmp/devops-t4q1.txt
+
+
+You should see the file listed.
+
+2. Copy file to S3 bucket
+aws s3 cp /tmp/devops-t4q1.txt s3://devops-s3-5009-t4q1/
+
+3. Verify upload
+aws s3 ls s3://devops-s3-5009-t4q1/
+
+
+You should see:
+
+devops-t4q1.txt

@@ -1,0 +1,160 @@
+Task Objective (Q5)
+
+Create a publicly accessible MySQL RDS instance with the following requirements:
+
+DB identifier: devops-rds-t3q4
+
+Engine: MySQL v8.4.5
+
+Instance class: db.t3.micro
+
+Public access: Yes
+
+Master username: devops_admin
+
+Storage type: gp2
+
+Storage size: 5 GiB
+
+Port: 3306
+
+Region: us-east-1
+
+Status must be Available
+
+Part A: Access AWS Console
+
+In the aws-client terminal, run:
+
+showcreds
+
+
+Copy the Console URL, Username, and Password.
+
+Log in to AWS Console.
+
+Set region to:
+
+us-east-1 (N. Virginia)
+
+Part B: Navigate to RDS
+
+Go to:
+
+Services → RDS
+
+
+Click:
+
+Databases → Create database
+
+Part C: Create RDS Database (Standard Create)
+Step 1: Database creation method
+
+Select:
+
+Standard create
+
+Step 2: Engine Options
+
+Engine type:
+
+MySQL
+
+
+Engine version:
+
+MySQL 8.4.5
+
+Step 3: Templates
+
+Select:
+
+Free tier
+
+
+(Still allows db.t3.micro)
+
+Step 4: DB Instance Settings
+
+DB instance identifier:
+
+devops-rds-t3q4
+
+
+Master username:
+
+devops_admin
+
+
+Master password:
+
+Enter a strong password
+
+Confirm password
+(Any valid password is acceptable for KodeKloud)
+
+Step 5: Instance Configuration
+
+DB instance class:
+
+db.t3.micro
+
+Step 6: Storage
+
+Storage type:
+
+gp2
+
+
+Allocated storage:
+
+5 GiB
+
+
+Disable storage autoscaling (if enabled by default)
+
+Step 7: Connectivity (Very Important)
+
+Public access:
+
+Yes
+
+
+VPC:
+
+Default VPC
+
+
+VPC security group:
+
+Default
+
+
+Availability Zone:
+
+No preference
+
+
+Database port:
+
+3306
+
+Step 8: Additional Configuration
+
+Leave ALL settings as default
+
+No backups / monitoring changes
+
+No encryption changes
+
+Step 9: Create Database
+
+Click:
+
+Create database
+
+
+Wait 3–5 minutes until status becomes:
+
+Available

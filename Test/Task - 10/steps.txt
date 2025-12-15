@@ -1,0 +1,109 @@
+Task Objective (Q-10)
+
+Create a VPC named devops-vpc-t5q2 in us-east-1 with any IPv4 CIDR block
+
+Create an Internet Gateway (IGW) named devops-ig-t5q2
+
+Attach the Internet Gateway to the VPC
+
+Use showcreds to access the AWS Console
+
+Part A: Access AWS Console
+
+In the aws-client terminal, run:
+
+showcreds
+
+
+Copy the Console URL, Username, and Password
+
+Open the URL in a browser and log in
+
+Ensure the region is set to:
+
+us-east-1 (N. Virginia)
+
+Part B: Create the VPC
+
+Go to:
+
+Services → VPC
+
+
+Click:
+
+Your VPCs → Create VPC
+
+VPC Configuration
+
+Resources to create:
+
+VPC only
+
+
+Name tag:
+
+devops-vpc-t5q2
+
+
+IPv4 CIDR block (any valid range, example):
+
+10.0.0.0/16
+
+
+IPv6 CIDR block:
+
+No IPv6 CIDR block
+
+
+Tenancy:
+
+Default
+
+
+Click:
+
+Create VPC
+
+Part C: Create Internet Gateway
+
+In the VPC console, click:
+
+Internet Gateways
+
+
+Click:
+
+Create internet gateway
+
+IGW Configuration
+
+Name tag:
+
+devops-ig-t5q2
+
+
+Click:
+
+Create internet gateway
+
+Part D: Attach Internet Gateway to VPC
+
+Select the Internet Gateway:
+
+devops-ig-t5q2
+
+
+Click:
+
+Actions → Attach to VPC
+
+
+Select:
+
+devops-vpc-t5q2
+
+
+Click:
+
+Attach internet gateway

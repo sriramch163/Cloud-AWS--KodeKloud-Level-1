@@ -1,0 +1,38 @@
+Task Objective (Q3)
+
+Create an IAM policy named iampolicy_anita-t2q2 in us-east-1 that provides read-only access to the EC2 console, allowing users to view EC2 instances, AMIs, and snapshots only.
+
+Step-by-Step Fix
+1. Switch to JSON Editor
+
+At the top right of the policy editor:
+
+Click JSON
+
+2. Replace Everything With This Policy
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Effect": "Allow",
+      "Action": [
+        "ec2:Describe*"
+      ],
+      "Resource": "*"
+    }
+  ]
+}
+
+3. Click Next
+4. Name the Policy
+
+Policy name:
+
+iampolicy_anita-t2q2
+
+
+(Optional description)
+
+Read-only access to EC2 instances, AMIs, and snapshots
+
+5. Click Create policy

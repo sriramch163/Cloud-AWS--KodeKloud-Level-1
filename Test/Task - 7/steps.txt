@@ -1,0 +1,153 @@
+Task Objective (Q-7)
+
+Create an S3 bucket named devops-s3-5009-t4q2
+
+Make the bucket publicly accessible (all public access)
+
+Upload an empty file named devops-t4q2.txt into the bucket
+
+Work only in us-east-1
+
+Use showcreds to access AWS Console
+
+Part A: Access AWS Console
+
+In the aws-client terminal, run:
+
+showcreds
+
+
+Copy the Console URL, Username, and Password
+
+Open the URL in a browser and log in
+
+Set region to:
+
+us-east-1 (N. Virginia)
+
+Part B: Create S3 Bucket
+
+Go to:
+
+Services → S3
+
+
+Click:
+
+Create bucket
+
+Bucket Configuration
+
+Bucket name:
+
+devops-s3-5009-t4q2
+
+
+AWS Region:
+
+us-east-1
+
+Object Ownership
+
+Select:
+
+ACLs enabled
+
+
+Object ownership:
+
+Bucket owner preferred
+
+Block Public Access (Very Important)
+
+Uncheck:
+
+Block all public access
+
+
+Confirm the warning by checking:
+
+I acknowledge that this bucket will be public
+
+Remaining Settings
+
+Leave all other settings as default
+
+Click:
+
+Create bucket
+
+Part C: Make the Bucket Public
+Step 1: Open Bucket
+
+Click on:
+
+devops-s3-5009-t4q2
+
+Step 2: Bucket Policy
+
+Go to:
+
+Permissions → Bucket policy
+
+
+Paste the following policy (replace bucket name if needed):
+
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "PublicReadGetObject",
+      "Effect": "Allow",
+      "Principal": "*",
+      "Action": "s3:GetObject",
+      "Resource": "arn:aws:s3:::devops-s3-5009-t4q2/*"
+    }
+  ]
+}
+
+
+Click:
+
+Save changes
+
+Step 3: Verify Public Access
+
+Permissions tab should show:
+
+Public access: Enabled
+
+Part D: Upload Empty File
+Step 1: Create Empty File (Local)
+
+On your local system:
+
+Create a file named:
+
+devops-t4q2.txt
+
+
+Leave it empty
+
+Step 2: Upload to S3
+
+Open bucket devops-s3-5009-t4q2
+
+Click:
+
+Upload
+
+
+Click:
+
+Add files
+
+
+Select:
+
+devops-t4q2.txt
+
+
+Click:
+
+Upload

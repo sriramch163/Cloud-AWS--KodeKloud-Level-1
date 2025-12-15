@@ -1,0 +1,99 @@
+Task Objective (Q4)
+
+Create an IAM user named iamuser_anita-t2q1
+
+Create an IAM group named iamgroup_anita-t2q1
+
+Work only in us-east-1
+
+Use showcreds to access the AWS Console
+
+⚠️ No policy attachment is required unless explicitly mentioned.
+
+Part A: Access AWS Console
+
+In the aws-client terminal, run:
+
+showcreds
+
+
+Copy:
+
+Console URL
+
+Username
+
+Password
+
+Open the URL in your browser and log in.
+
+Confirm the region is us-east-1 (N. Virginia).
+
+Note: IAM is global, but KodeKloud still requires the region to be us-east-1.
+
+Part B: Create IAM User
+
+Go to:
+
+Services → IAM
+
+
+Click:
+
+Users → Create user
+
+User Configuration
+
+User name:
+
+iamuser_anita-t2q1
+
+
+Click Next
+
+Permissions
+
+Select:
+
+Add user to group
+
+
+Do NOT create or attach any policy (not required)
+
+Click Next
+
+Review
+
+Click Create user
+
+Part C: Create IAM Group
+
+In IAM, click:
+
+User groups → Create group
+
+Group Configuration
+
+Group name:
+
+iamgroup_anita-t2q1
+
+
+Do NOT attach any policies
+
+Click Create group
+
+Part D: (Optional but Safe) Add User to Group
+
+Not explicitly required, but safe and commonly accepted.
+
+Open iamgroup_anita-t2q1
+
+Click Add users
+
+Select:
+
+iamuser_anita-t2q1
+
+
+Click Add users

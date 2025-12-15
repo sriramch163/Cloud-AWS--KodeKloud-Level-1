@@ -1,0 +1,157 @@
+Task Objective (Q-6)
+
+Create one publicly accessible RDS instance using the Sandbox template with the following details:
+
+DB identifier: devops-rds-t3q1
+
+Engine: MySQL v8.4.5
+
+Instance class: db.t3.micro
+
+Master username: devops_admin
+
+Storage type: gp2
+
+Storage size: 5 GiB
+
+Public accessibility: Yes
+
+Remaining settings: Default
+
+Final state: Available
+
+Region: us-east-1
+
+Part A: Access AWS Console
+
+In the aws-client terminal, run:
+
+showcreds
+
+
+Copy the Console URL, Username, and Password.
+
+Open the URL in a browser and log in.
+
+Ensure the region is set to:
+
+us-east-1 (N. Virginia)
+
+Part B: Navigate to RDS
+
+Go to:
+
+Services → RDS
+
+
+Click:
+
+Databases → Create database
+
+Part C: Create RDS Instance (Sandbox Template)
+Step 1: Database Creation Method
+
+Select:
+
+Standard create
+
+Step 2: Engine Options
+
+Engine type:
+
+MySQL
+
+
+Engine version:
+
+MySQL 8.4.5
+
+Step 3: Templates (Important)
+
+Select:
+
+Sandbox
+
+
+⚠️ This is mandatory for Q-6. Do NOT select Free Tier or Production.
+
+Step 4: DB Settings
+
+DB instance identifier:
+
+devops-rds-t3q1
+
+
+Master username:
+
+devops_admin
+
+
+Master password:
+
+Enter any valid strong password
+
+Confirm password
+
+Step 5: Instance Configuration
+
+DB instance class:
+
+db.t3.micro
+
+Step 6: Storage
+
+Storage type:
+
+gp2
+
+
+Allocated storage:
+
+5 GiB
+
+
+Disable Storage autoscaling (if enabled)
+
+Step 7: Connectivity
+
+Public access:
+
+Yes
+
+
+VPC:
+
+Default VPC
+
+
+VPC security group:
+
+Default
+
+
+Availability Zone:
+
+No preference
+
+
+Database port:
+
+3306
+
+Step 8: Additional Configuration
+
+Leave ALL remaining settings as default
+
+No backup, monitoring, encryption, or maintenance changes
+
+Step 9: Create Database
+
+Click:
+
+Create database
+
+
+Wait until the DB status becomes:
+
+Available

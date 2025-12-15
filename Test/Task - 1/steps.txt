@@ -1,0 +1,72 @@
+Task Objective (Q1)
+
+Create an EBS volume with specific configuration and attach it to an existing EC2 instance in the us-east-1 region, then retrieve AWS console credentials using the AWS client host.
+
+Part A: Open AWS Console
+
+In the AWS client terminal (KodeKloud environment), run:
+
+showcreds
+
+
+Copy the Console URL, Username, and Password.
+
+Open the URL in a browser and log in.
+
+Ensure the region is set to us-east-1 (N. Virginia) from the top-right region selector.
+
+Part B: Create the EBS Volume (Console)
+
+From AWS Console, go to:
+
+Services → EC2
+
+
+In the left sidebar, scroll to Elastic Block Store → click Volumes.
+
+Click Create volume.
+
+Configure the volume:
+
+Volume type: gp3
+
+Size: 2 GiB
+
+Availability Zone:
+Select the same AZ as the instance devops-ec2-t1q4
+(Example: us-east-1a)
+
+Expand Tags → click Add tag
+
+Key: Name
+
+Value: devops-volume-t1q4
+
+Click Create volume.
+
+Wait until the volume status shows Available.
+
+Part C: Attach the Volume to EC2 Instance
+
+Select the volume devops-volume-t1q4.
+
+Click Actions → Attach volume.
+
+Attach configuration:
+
+Instance: devops-ec2-t1q4
+
+Device name:
+
+/dev/sdb
+
+
+Click Attach volume.
+
+Verify:
+
+Volume state: In-use
+
+Attached instance: devops-ec2-t1q4
+
+Device: /dev/sdb

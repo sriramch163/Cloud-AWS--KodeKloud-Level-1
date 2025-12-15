@@ -1,0 +1,133 @@
+Task Objective (Q2)
+
+Create a new EC2 key pair.
+
+Launch an EC2 instance with specific configurations.
+
+Enable Stop Protection on the EC2 instance.
+
+Work only in the us-east-1 region.
+
+Use showcreds to access the AWS Console.
+
+Part A: Access AWS Console
+
+In the aws-client terminal, run:
+
+showcreds
+
+
+Copy:
+
+AWS Console URL
+
+Username
+
+Password
+
+Open the URL in a browser and log in.
+
+Set the region to us-east-1 (N. Virginia) from the top-right corner.
+
+Part B: Create Key Pair
+
+Go to:
+
+Services → EC2
+
+
+In the left menu, click:
+
+Network & Security → Key Pairs
+
+
+Click Create key pair.
+
+Key Pair Configuration:
+
+Name: devops-kp-t1q1
+
+Key pair type: RSA
+
+Private key file format: .pem (default)
+
+Click Create key pair.
+
+The key file will download automatically (this is expected).
+
+Part C: Create EC2 Instance
+
+Go to:
+
+EC2 → Instances
+
+
+Click Launch instance.
+
+Step 1: Name & Tags
+
+Name: devops-ec2-t1q1
+
+Step 2: Application and OS Image (AMI)
+
+Select Amazon Linux
+
+Choose Amazon Linux 2 AMI (HVM)
+(Default selection is acceptable)
+
+Step 3: Instance Type
+
+Select:
+
+t2.micro
+
+Step 4: Key Pair
+
+Select existing key pair:
+
+devops-kp-t1q1
+
+Step 5: Network Settings
+
+VPC: Default
+
+Subnet: Default
+
+Security group:
+
+Select existing
+
+Choose: default
+
+(No changes required)
+
+Step 6: Storage
+
+Leave default settings unchanged.
+
+Step 7: Launch Instance
+
+Click Launch instance
+
+Wait until instance state becomes Running
+
+Part D: Enable Stop Protection (Critical Step)
+
+Go to:
+
+EC2 → Instances
+
+
+Select the instance devops-ec2-t1q1.
+
+Click:
+
+Actions → Instance settings → Change stop protection
+
+
+Check:
+
+Enable
+
+
+Click Save.

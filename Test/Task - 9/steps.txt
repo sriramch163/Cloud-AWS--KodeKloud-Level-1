@@ -1,0 +1,80 @@
+Task Objective (Q-9)
+
+Create a VPC with the following configuration:
+
+VPC name: devops-vpc-t5q3
+
+IPv4 CIDR block: 192.168.0.0/24
+
+Region: us-east-1
+
+No additional subnets, gateways, or routing required
+
+Part A: Access AWS Console
+
+In the aws-client terminal, run:
+
+showcreds
+
+
+Copy the Console URL, Username, and Password.
+
+Open the URL in a browser and log in.
+
+Ensure the region is set to:
+
+us-east-1 (N. Virginia)
+
+Part B: Navigate to VPC Service
+
+From the AWS Console, go to:
+
+Services → VPC
+
+
+In the left sidebar, click:
+
+Your VPCs
+
+
+Click:
+
+Create VPC
+
+Part C: Create the VPC
+Step 1: VPC Settings
+
+Resources to create:
+
+VPC only
+
+
+Name tag:
+
+devops-vpc-t5q3
+
+
+IPv4 CIDR block:
+
+192.168.0.0/24
+
+
+IPv6 CIDR block:
+
+No IPv6 CIDR block
+
+
+Tenancy:
+
+Default
+
+Step 2: Create
+
+Click:
+
+Create VPC
+
+
+Wait for the success message:
+
+VPC devops-vpc-t5q3 created
